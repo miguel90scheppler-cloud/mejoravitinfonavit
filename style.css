@@ -1,0 +1,195 @@
+```css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f3f5fa;
+}
+
+/* Encabezado */
+
+header{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1920");
+    background-size:cover;
+    background-position:center;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.hero{
+    text-align:center;
+    color:white;
+    padding-top:180px;
+}
+
+.hero h1{
+    font-size:65px;
+    max-width:900px;
+    margin:auto;
+}
+
+.hero p{
+    font-size:24px;
+    margin-top:25px;
+    margin-bottom:40px;
+}
+
+.boton{
+    background:linear-gradient(135deg,#c40000,#ff3d3d);
+    color:white;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-size:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+/* Servicios */
+
+.beneficios{
+    padding:100px 8%;
+}
+
+.beneficios h2{
+    text-align:center;
+    color:#b30000;
+    font-size:50px;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    gap:35px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    width:340px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.card summary{
+    cursor:pointer;
+    padding:25px;
+    list-style:none;
+    background:linear-gradient(135deg,#b30000,#ff4343);
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.contenido{
+    padding:25px;
+}
+
+.item{
+    background:#f4f4f4;
+    padding:18px;
+    border-radius:15px;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+/* Contacto */
+
+.contacto{
+    text-align:center;
+    padding:100px 8%;
+    background:linear-gradient(135deg,#b30000,#ff3838);
+    color:white;
+}
+
+.contacto h2{
+    font-size:50px;
+}
+
+.contacto p{
+    margin:30px 0;
+    font-size:22px;
+}
+
+/* Footer */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+/* WhatsApp */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    border-radius:50px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.card{
+    width:100%;
+}
+
+}
+```
